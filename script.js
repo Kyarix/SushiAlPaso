@@ -13,6 +13,7 @@ const productos = [
     { id: 21, cat: "Entradas", nombre: "Oni Burger Pollo (Pack x2)", precio: 13000, ingredientes: "Rebozado en panko y frito. Relleno de bastoncitos de pollo rebozados en panko, con mayo spice.", imagen: "imagenes/OniBurger.jfif", piezas: "2 Unid.", popular: true },
     { id: 22, cat: "Entradas", nombre: "Oni Burger Atún (Pack x2)", precio: 13000, ingredientes: "Rebozado en panko y frito. Relleno de lomo de Atún con mayonesa.", imagen: "imagenes/OniBurger.jfif", piezas: "2 Unid.", popular: true },
     { id: 23, cat: "Entradas", nombre: "Oni Burger Kanikama (Pack x2)", precio: 13000, ingredientes: "Rebozado en panko y frito. Relleno de Kanikama y mayonesa.", imagen: "imagenes/OniBurger.jfif", piezas: "2 Unid." },
+    { id: 24, cat: "Entradas", nombre: "Oni Burger Ebi Crunch (Pack x2)", precio: 13000, ingredientes: "Relleno de langostinos crocantes rebozados en panko, con mayo spice. Envuelto en sésamo.", imagen: "imagenes/OniBurger.jfif", piezas: "2 Unid." },
 
     // COMBOS
     { id: 3, cat: "Combos", nombre: "Barquito Premium 40", precio: 65000, ingredientes: "Surtido de Rolls fríos. Contiene 8 Red Pasion, 8 Ebi Furai, 8 Karaage Roll, 8 Tuna Deluxe y 8 Sweet Kani. Incluye 4 juegos de palillos y 4 salsas de soja y 2 de maracuyá.", imagen: "imagenes/Combo1.jpg", piezas: "40 Piezas", popular: true },
